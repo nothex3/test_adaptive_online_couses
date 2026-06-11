@@ -1,0 +1,12 @@
+{
+  "name": "courses-catalog-test-task",
+  "version": "1.0.0",
+  "description": "Pixel-perfect responsive course catalog with live search and filters.",
+  "scripts": {
+    "build:css": "sass src/scss/style.scss css/style.css --no-source-map",
+    "watch:css": "sass --watch src/scss/style.scss css/style.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.89.2"
+  }
+}

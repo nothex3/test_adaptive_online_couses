@@ -1,0 +1,90 @@
+.course-card {
+  display: flex;
+  min-height: 437px;
+  overflow: hidden;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(27, 34, 45, 0.06), 0 18px 34px rgba(27, 34, 45, 0.08);
+
+  &__media {
+    overflow: hidden;
+    aspect-ratio: 390 / 240;
+    background-color: #ffcf2f;
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__body {
+    display: flex;
+    min-height: 197px;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 24px 24px;
+  }
+
+  &__category {
+    display: inline-flex;
+    min-height: 23px;
+    align-items: center;
+    padding: 0 10px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1;
+    color: #ffffff;
+    border-radius: 4px;
+  }
+
+  &__category--marketing {
+    background-color: #12caa2;
+  }
+
+  &__category--management {
+    background-color: #5b86f7;
+  }
+
+  &__category--hr-recruiting {
+    background-color: #ff8b22;
+  }
+
+  &__category--design {
+    background-color: #f72b75;
+  }
+
+  &__category--development {
+    background-color: #6f63f6;
+  }
+
+  &__title {
+    margin: 25px 0 0;
+    font-size: clamp(18px, 1.04vw, 20px);
+    font-weight: 800;
+    line-height: 1.42;
+    letter-spacing: -0.02em;
+    color: #252937;
+  }
+
+  &__meta {
+    margin: auto 0 0;
+    font-size: clamp(15px, 0.94vw, 18px);
+    font-weight: 400;
+    line-height: 1.4;
+    color: #7d838f;
+  }
+
+  &__price {
+    font-size: clamp(17px, 1.04vw, 20px);
+    font-weight: 600;
+    color: #ff3434;
+  }
+
+  &__separator {
+    margin: 0 7px;
+    color: #aeb3bc;
+  }
+}
